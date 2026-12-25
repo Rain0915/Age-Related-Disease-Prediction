@@ -1,0 +1,4 @@
+model,roc_auc,balanced_accuracy,log_loss
+Logistic,0.879,0.8019,0.4279
+Boosting,0.9437,0.8159,0.2149
+MLP,0.8538,0.7239,0.4519
